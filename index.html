@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>To-Do List + Reminder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+        <h2>To-Do List + Reminder <img src="https://cdn-icons-png.flaticon.com/512/4697/4697260.png"></h2>
+        <div class="template-section">
+                <button onclick="toggleTemplates()" class="template-toggle-btn">Quick Add Templates</button>
+                <div id="templateList" class="template-list" style="display: none;">
+                    <button onclick="addFromTemplate('Morning coffee break', 1)" class="template-btn">
+                        ☕ Morning Coffee (1hr)
+                    </button>
+                    <button onclick="addFromTemplate('Workout session', 2)" class="template-btn">
+                        💪 Workout (2hrs)
+                    </button>
+                    <button onclick="addFromTemplate('Read for 30 minutes', 3)" class="template-btn">
+                        📚 Reading Time (3hrs)
+                    </button>
+                    <button onclick="addFromTemplate('Team meeting', 4)" class="template-btn">
+                        💼 Work Meeting (4hrs)
+                    </button>
+                    <button onclick="addFromTemplate('Buy groceries', 5)" class="template-btn">
+                        🛒 Grocery Shopping (5hrs)
+                    </button>
+                    <button onclick="addFromTemplate('Lunch time', 6)" class="template-btn">
+                        🍽 Lunch Break (6hrs)
+                    </button>
+                </div>
+            </div>
+
+        <div class="input-area">
+            <input type="text" id="task" placeholder="Enter task">
+            <input type="datetime-local" id="time">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <ul id="taskList"></ul>
+        </div>
+    </div>
+    
+    </body>
+
+    <script src="script.js"></script>
+</body>
+</html>
